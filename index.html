@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calangus Digital</title>
+<meta name="description" content="Calangus Digital: estúdio independente de jogos feito no Brasil, criador do Mata Adentro.">
+<meta property="og:title" content="Calangus Digital">
+<meta property="og:description" content="Estúdio independente de jogos feito no Brasil. Indie game studio from Brazil.">
+<meta property="og:image" content="img/mataadentro-pt.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  // abre no idioma do navegador (português ou inglês) e lembra a escolha
+  (function () {
+    var l = localStorage.getItem("lang") || ((navigator.language || "pt").toLowerCase().indexOf("pt") === 0 ? "pt" : "en");
+    document.documentElement.lang = l === "pt" ? "pt-BR" : "en";
+  })();
+</script>
+</head>
+<body>
+<div class="top">
+  <button id="lang" type="button" aria-label="Mudar idioma / Change language"><span class="pt">EN</span><span class="en">PT</span></button>
+</div>
+
+<header class="hero">
+  <img class="logo" src="img/logo.png" alt="Calangus Digital" width="1220" height="370">
+  <p class="tagline">
+    <span class="pt">Jogos independentes feitos no Brasil.</span>
+    <span class="en">Independent games made in Brazil.</span>
+  </p>
+</header>
+
+<main>
+  <section class="intro">
+    <p class="pt">Somos um estúdio pequeno que faz jogos para celular inspirados na cultura, nas lendas e nas paisagens brasileiras. Sem anúncios empurrados, sem truques: só jogo bom de jogar.</p>
+    <p class="en">We are a small studio making mobile games inspired by Brazilian culture, legends and landscapes. No pushy ads, no tricks: just games that are fun to play.</p>
+  </section>
+
+  <h2><span class="pt">Nossos jogos</span><span class="en">Our games</span></h2>
+
+  <article class="game">
+    <picture class="art">
+      <img class="pt" src="img/mataadentro-pt.jpg" alt="Mata Adentro: os heróis e as lendas do jogo no sertão ao pôr do sol" width="1024" height="500">
+      <img class="en" src="img/mataadentro-en.jpg" alt="Mata Adentro: the game's heroes and legends in the backlands at sunset" width="1024" height="500" loading="lazy">
+    </picture>
+    <div class="game-body">
+      <div class="game-head">
+        <img src="img/mataadentro-icone.png" alt="" width="64" height="64">
+        <div>
+          <h3>Mata Adentro</h3>
+          <p class="sub"><span class="pt">Roguelite de ação · iPhone, iPad e Android</span><span class="en">Action roguelite · iPhone, iPad and Android</span></p>
+        </div>
+      </div>
+      <p class="pt">Anos de seca. A água da vila foi levada para a Mata Adentro, o coração escondido do país. Atravesse a Caatinga, a Mata Atlântica, o Pantanal e a Amazônia, enfrente a Mula sem Cabeça, o Boitatá, o Boto e o Curupira, e traga a chuva de volta. Cada partida é um mapa novo.</p>
+      <p class="en">Years of drought. The village's water was taken to the Mata Adentro, the hidden heart of the country. Cross the Caatinga, the Atlantic Forest, the Pantanal and the Amazon, face the Headless Mule, the Boitatá, the Pink Dolphin and the Curupira, and bring the rain back. Every run is a new map.</p>
+      <ul class="tags">
+        <li><span class="pt">Gratuito</span><span class="en">Free</span></li>
+        <li><span class="pt">Sem anúncios</span><span class="en">No ads</span></li>
+        <li><span class="pt">Sem compras</span><span class="en">No purchases</span></li>
+        <li><span class="pt">Joga sem internet</span><span class="en">Plays offline</span></li>
+        <li>PT · EN</li>
+      </ul>
+      <div class="shots">
+        <img class="pt" src="img/pt_2_caatinga.jpg" alt="Caatinga" width="960" height="540" loading="lazy">
+        <img class="pt" src="img/pt_3_chefe.jpg" alt="Chefe Boitatá" width="960" height="540" loading="lazy">
+        <img class="pt" src="img/pt_6_personagens.jpg" alt="Personagens" width="960" height="540" loading="lazy">
+        <img class="en" src="img/en_2_caatinga.jpg" alt="Caatinga" width="960" height="540" loading="lazy">
+        <img class="en" src="img/en_3_chefe.jpg" alt="Boitatá boss" width="960" height="540" loading="lazy">
+        <img class="en" src="img/en_6_personagens.jpg" alt="Characters" width="960" height="540" loading="lazy">
+      </div>
+      <p class="soon"><span class="pt">Em breve na App Store e no Google Play.</span><span class="en">Coming soon to the App Store and Google Play.</span></p>
+      <p class="links">
+        <a href="https://jjorgeneto.github.io/mataadentro-site/"><span class="pt">Suporte</span><span class="en">Support</span></a>
+        <a href="https://jjorgeneto.github.io/mataadentro-site/privacidade.html"><span class="pt">Política de privacidade</span><span class="en">Privacy policy</span></a>
+      </p>
+    </div>
+  </article>
+
+  <h2><span class="pt">Contato</span><span class="en">Contact</span></h2>
+  <section class="contact">
+    <p class="pt">Dúvidas, imprensa ou parcerias:</p>
+    <p class="en">Questions, press or partnerships:</p>
+    <p><a class="mail" href="mailto:jorge.neto@calangusdigital.com">jorge.neto@calangusdigital.com</a></p>
+  </section>
+</main>
+
+<footer>© 2026 Calangus Digital</footer>
+
+<script>
+  document.getElementById("lang").addEventListener("click", function () {
+    var pt = document.documentElement.lang === "pt-BR";
+    document.documentElement.lang = pt ? "en" : "pt-BR";
+    localStorage.setItem("lang", pt ? "en" : "pt");
+  });
+</script>
+</body>
+</html>
